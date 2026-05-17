@@ -1,23 +1,37 @@
-body{
-    padding:0;
-    margin:0;
+* {
+    margin: 0;
+    padding: 0;
 }
 
-.cont{
-    width: 350px;
-    margin: 0 auto;
-    margin-top: 100px;
-    margin-left: 440px;
+body {
+    width: 100vw;
+    height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background-color: white;
 }
 
-.btn{
-    width: 210%;
-    margin-top: 0px;
-    padding: 15px;
-    background-color: lightgrey;
-    border-radius: 10px;
-    cursor: pointer;   
+.card-container {
+    margin: 10vh 25vw;
+    width: 50vw;
+    height: 80vh;
 }
-.img{
+
+.card-container img {
+    display: block; 
+    width: 100%;
+    height: 80%; 
+    object-fit: cover;
     border-radius: 10px;
+}
+
+.card-container button {
+    display: block;
+    width: 100%;
+    height: 20%; 
+    background-color: lightgreen;
+    border: none;
+    font-size: 0.8rem; 
+    cursor: pointer;
+    border-radius: 10px;
+    transition: opacity 0.3s ease, transform 0.1s ease;
 }
