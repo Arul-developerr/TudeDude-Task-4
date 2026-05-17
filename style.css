@@ -1,0 +1,23 @@
+body{
+    padding:0;
+    margin:0;
+}
+
+.cont{
+    width: 350px;
+    margin: 0 auto;
+    margin-top: 100px;
+    margin-left: 440px;
+}
+
+.btn{
+    width: 210%;
+    margin-top: 0px;
+    padding: 15px;
+    background-color: lightgrey;
+    border-radius: 10px;
+    cursor: pointer;   
+}
+.img{
+    border-radius: 10px;
+}
