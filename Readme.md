@@ -6,3 +6,4 @@
 
 4. By using css place the both image and button in the center of the screen
 
+5. Extract the z-file and open in the vs code copy the path or run in open with live server 
